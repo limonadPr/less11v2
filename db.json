@@ -1,7 +1,9 @@
-{
-
-    "users": [
-
-
-    ]
-}
+{"users": [
+    {
+        "id": 1,
+        "name": "limonad",
+        "surname": "Pr",
+        "photo_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQs0bF0UgkNr-oN7ZDm-xvdvrtTv99t3JrJtkvo1VLsnQ&s=10",
+        "balance": 1500
+    }
+]}
